@@ -198,6 +198,9 @@ button:hover {
   height: 200px;
   width: 250px;
 }
+/* Feauture Tugadi */
+
+/* Pricing Boshlandi */
 .pricing {
   display: flex;
   justify-content: center;
@@ -264,8 +267,9 @@ ul {
   color: rgb(251, 158, 254);
   text-align: center;
 }
-/* Features Tugadi */
+/* pricing Tugadi */
 
+/* Contact Boshlandi */
 .contact-left {
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(15px);
@@ -351,7 +355,8 @@ ul li {
   width: 450px;
   border-radius: 20px;
 }
-
+/* Contact Tugadi */
+/* Footer Boshlandi */
 .footer {
   text-align: center;
   padding: 40px 20px;
@@ -380,6 +385,8 @@ h5 {
 .footer_links a:hover {
   opacity: 1;
 }
+/* Footer Tugadi */
+
 /* Responsive Boshlandi */
 @media (max-width: 990px) {
   .navbar button {
